@@ -1,0 +1,335 @@
+[
+  {
+    "name": "Economics",
+    "type": "directory",
+    "path": "Files/Economics",
+    "children": [
+      {
+        "name": "白嫖经济学.pdf",
+        "type": "file",
+        "path": "Files/Economics/白嫖经济学.pdf",
+        "size": 10319411,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.660Z"
+      }
+    ]
+  },
+  {
+    "name": "Politics",
+    "type": "directory",
+    "path": "Files/Politics",
+    "children": [
+      {
+        "name": "四川人民的大救星——李井泉之公共食堂 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/四川人民的大救星——李井泉之公共食堂 2.pdf",
+        "size": 124129,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.660Z"
+      },
+      {
+        "name": "四川人民的大救星——李井泉之公共食堂.pdf",
+        "type": "file",
+        "path": "Files/Politics/四川人民的大救星——李井泉之公共食堂.pdf",
+        "size": 5102618,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.682Z"
+      },
+      {
+        "name": "宋代司法审判制度及当代意义 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/宋代司法审判制度及当代意义 2.pdf",
+        "size": 142763,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.683Z"
+      },
+      {
+        "name": "宋代司法审判制度及当代意义.pdf",
+        "type": "file",
+        "path": "Files/Politics/宋代司法审判制度及当代意义.pdf",
+        "size": 6753066,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.709Z"
+      },
+      {
+        "name": "宋代福利制度（公墓篇） 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/宋代福利制度（公墓篇） 2.pdf",
+        "size": 180616,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.710Z"
+      },
+      {
+        "name": "宋代福利制度（公墓篇）.pdf",
+        "type": "file",
+        "path": "Files/Politics/宋代福利制度（公墓篇）.pdf",
+        "size": 8066621,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.744Z"
+      },
+      {
+        "name": "理性与良知：“大跃进”时期的县级官员 (李若建) 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/理性与良知：“大跃进”时期的县级官员 (李若建) 2.pdf",
+        "size": 405497,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.746Z"
+      },
+      {
+        "name": "理性与良知：“大跃进”时期的县级官员 (李若建).pdf",
+        "type": "file",
+        "path": "Files/Politics/理性与良知：“大跃进”时期的县级官员 (李若建).pdf",
+        "size": 464895,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.748Z"
+      },
+      {
+        "name": "皇汉的理论水平说明——漢之声专用号.pdf",
+        "type": "file",
+        "path": "Files/Politics/皇汉的理论水平说明——漢之声专用号.pdf",
+        "size": 2374700,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.758Z"
+      },
+      {
+        "name": "禁止各国腐败分子及家属入境——凸显美式反腐的霸道 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/禁止各国腐败分子及家属入境——凸显美式反腐的霸道 2.pdf",
+        "size": 90758,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.758Z"
+      },
+      {
+        "name": "禁止各国腐败分子及家属入境——凸显美式反腐的霸道.pdf",
+        "type": "file",
+        "path": "Files/Politics/禁止各国腐败分子及家属入境——凸显美式反腐的霸道.pdf",
+        "size": 4783674,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.780Z"
+      },
+      {
+        "name": "解放神学：将经书写在大地上的神学 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/解放神学：将经书写在大地上的神学 2.pdf",
+        "size": 288679,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.780Z"
+      },
+      {
+        "name": "解放神学：将经书写在大地上的神学.pdf",
+        "type": "file",
+        "path": "Files/Politics/解放神学：将经书写在大地上的神学.pdf",
+        "size": 13075763,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.840Z"
+      },
+      {
+        "name": "追风小叶事件总结：念经其实是有用的 2.pdf",
+        "type": "file",
+        "path": "Files/Politics/追风小叶事件总结：念经其实是有用的 2.pdf",
+        "size": 199528,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.841Z"
+      },
+      {
+        "name": "追风小叶事件总结：念经其实是有用的.pdf",
+        "type": "file",
+        "path": "Files/Politics/追风小叶事件总结：念经其实是有用的.pdf",
+        "size": 8873133,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.878Z"
+      }
+    ]
+  },
+  {
+    "name": "Socialogy",
+    "type": "directory",
+    "path": "Files/Socialogy",
+    "children": [
+      {
+        "name": "中国科研论文数量全球第一，为何诺贝尔奖仍缺席？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/中国科研论文数量全球第一，为何诺贝尔奖仍缺席？.pdf",
+        "size": 4811547,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.898Z"
+      },
+      {
+        "name": "为什么巴菲特能成功.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/为什么巴菲特能成功.pdf",
+        "size": 11170199,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:39.944Z"
+      },
+      {
+        "name": "人際交往.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/人際交往.pdf",
+        "size": 87058948,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.307Z"
+      },
+      {
+        "name": "什么是日耳曼赢学.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/什么是日耳曼赢学.pdf",
+        "size": 9668088,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.349Z"
+      },
+      {
+        "name": "从相亲圈到资本市场，留学生面临贬值困境.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/从相亲圈到资本市场，留学生面临贬值困境.pdf",
+        "size": 10086979,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.392Z"
+      },
+      {
+        "name": "处女膜自然及手术形态变化的简易图示.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/处女膜自然及手术形态变化的简易图示.pdf",
+        "size": 13098970,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.449Z"
+      },
+      {
+        "name": "大家通过相亲都明白了什么道理,得了什么感悟.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/大家通过相亲都明白了什么道理,得了什么感悟.pdf",
+        "size": 4143650,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.466Z"
+      },
+      {
+        "name": "大饥荒时代的四川——曹树基.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/大饥荒时代的四川——曹树基.pdf",
+        "size": 25661079,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.556Z"
+      },
+      {
+        "name": "女权恐怖分子被正义人士制裁.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/女权恐怖分子被正义人士制裁.pdf",
+        "size": 18155760,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.635Z"
+      },
+      {
+        "name": "如何应对女权分子的恶意提问？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/如何应对女权分子的恶意提问？.pdf",
+        "size": 7559813,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.667Z"
+      },
+      {
+        "name": "如何看待湖北推行「妈妈岗」支持育儿妇女弹性工作？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/如何看待湖北推行「妈妈岗」支持育儿妇女弹性工作？.pdf",
+        "size": 16216369,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.738Z"
+      },
+      {
+        "name": "如何评价“孔虐”这个梗？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/如何评价“孔虐”这个梗？.pdf",
+        "size": 32084259,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.881Z"
+      },
+      {
+        "name": "妈妈岗：国服版庶务科来了吗？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/妈妈岗：国服版庶务科来了吗？.pdf",
+        "size": 8955936,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:40.920Z"
+      },
+      {
+        "name": "样本选择——社保的石头 韩国已经摸过了.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/样本选择——社保的石头 韩国已经摸过了.pdf",
+        "size": 22094873,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.016Z"
+      },
+      {
+        "name": "淘宝推出「高退款人群屏蔽功能」，仅对服饰行业商家开放，会影响用户正常退换货吗？怎么算是高退款？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/淘宝推出「高退款人群屏蔽功能」，仅对服饰行业商家开放，会影响用户正常退换货吗？怎么算是高退款？.pdf",
+        "size": 12635807,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.072Z"
+      },
+      {
+        "name": "爹亲娘亲不如慈父斯大林亲~.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/爹亲娘亲不如慈父斯大林亲~.pdf",
+        "size": 31761646,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.208Z"
+      },
+      {
+        "name": "用科学解释魔法的话，魔法的原理是什么？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/用科学解释魔法的话，魔法的原理是什么？.pdf",
+        "size": 21680239,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.300Z"
+      },
+      {
+        "name": "程序是怎样跑起来的_矢泽久雄.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/程序是怎样跑起来的_矢泽久雄.pdf",
+        "size": 36696051,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.355Z"
+      },
+      {
+        "name": "耄耋之年得子的例子.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/耄耋之年得子的例子.pdf",
+        "size": 24186019,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.461Z"
+      },
+      {
+        "name": "要不要给导师送土特产？.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/要不要给导师送土特产？.pdf",
+        "size": 4331517,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.480Z"
+      },
+      {
+        "name": "论强奸罪应当废除——基于后现代女性主义立场的一种观点.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/论强奸罪应当废除——基于后现代女性主义立场的一种观点.pdf",
+        "size": 562056,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.481Z"
+      },
+      {
+        "name": "论给小孩适度零花钱的重要性.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/论给小孩适度零花钱的重要性.pdf",
+        "size": 7251628,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.511Z"
+      },
+      {
+        "name": "马克思论满洲鞑子.pdf",
+        "type": "file",
+        "path": "Files/Socialogy/马克思论满洲鞑子.pdf",
+        "size": 4227862,
+        "extension": ".pdf",
+        "lastModified": "2026-01-17T12:30:41.530Z"
+      }
+    ]
+  }
+]
